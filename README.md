@@ -61,15 +61,20 @@ I would like to make Snudge run on a single, public database, so my grandma and 
 
 ## Screenshots
 Dashboard
+
 <img width="996" height="555" alt="image" src="https://github.com/user-attachments/assets/80a97d59-2adc-4d0c-9aa1-d84361a184bf" />
 
 Submitting a Ticket Request
+
 <img width="700" height="447" alt="image" src="https://github.com/user-attachments/assets/f5c85359-c6c3-476f-a6d5-af509a37f3f3" />
 
 Managing a Ticket
+
 <img width="671" height="441" alt="image" src="https://github.com/user-attachments/assets/6a1d5527-e997-4705-b4da-e129d07c24a9" />
+
 
 <img width="667" height="438" alt="image" src="https://github.com/user-attachments/assets/06f2dbdd-f3c6-44c1-aa09-46ca461b8561" />
 
 Managing a Ticket (Admin)
+
 <img width="670" height="445" alt="image" src="https://github.com/user-attachments/assets/59e68c01-db54-4013-95e2-7dcb6d917091" />
